@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    border-radius: 8px;
+    border: 2px solid #3882F6;
+    padding: 8px 28px;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+p {
+    margin: 10px 0px 10px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header,
+.hero,
+.footer {
+    background-color: #1F2937;
+}
+
+.logo-text {
+    font-size: 24px;
+}
+
+.hero,
+.header {
+    padding: 20px 100px 20px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 100px;
+}
+
+.hero-image {
+    width: 350px;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 12px;
+}
+
+.hero-main-text,
+.information-heading {
+    font-weight: 900;
+}
+
+.hero-secondary-text,
+.quote-owner {
+    font-size: 18px;
+}
+
+.footer,
+.logo-text,
+.hero-main-text,
+.call-to-action,
+a,
+button {
+    color: #F9FAF8;
+}
+
+.hero-main-text {
+    font-size: 48px;
+}
+
+.hero-secondary-text {
+    color:#E5E7EB;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  width: 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.icon-box {
+  width: 160px;
+  height: 160px;
+  border: 4px solid #3882F6;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.feature-icon {
+  width: 64px;
+  height: 64px;
+  fill: none;
+  stroke: #3882F6;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.feature-card p {
+  font-size: 16px;
+  color: #4B5563;
+  line-height: 1.4;
+}
+
+.information-heading,
+.quote-text {
+    font-size: 36px;
+}
+
+.information-heading,
+.quote {
+    color: #1F2937;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    font-weight: 300;
+    padding: 100px 200px 100px;
+}
+
+.quote-text {
+    font-style: italic;
+}
+
+.quote-owner {
+    text-align: right;
+    font-weight: bold;
+}
+
+.call-to-action,
+button {
+    background-color: #3882F6;
+}
+
+.information {
+    padding: 60px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.call-to-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: auto 150px auto;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.sign-up-section {
+    padding: 30px 100px 20px;
+}
+
+.sign-up-button {
+    border: 2px solid white;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+}
