@@ -6,6 +6,11 @@ A multi-section product landing page for a fictional VPN and cybersecurity servi
 
 ---
 
+## Live Demo
+🔗 **[View Live Site](https://erika-b-patricio.github.io/landing-page/)**
+
+---
+
 ## Built With
 - **HTML5**
 - **CSS3**
